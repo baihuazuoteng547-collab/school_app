@@ -1,0 +1,143 @@
+﻿/* 全体設定 */
+body {
+    font-family: "Yu Gothic", sans-serif;
+    background: #f7f9fb;
+    text-align: center;
+    margin: 0;
+    padding: 40px;
+}
+
+/* タイトル */
+.menu-title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* ようこそメッセージ */
+.welcome {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* カード配置（2列＋中央1列） */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 180px);
+    gap: 30px;
+    justify-content: center;
+}
+
+/* カードデザイン */
+.menu-card {
+    background: #e0e4e9;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 120px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+}
+
+/* ホバー時のアニメーション */
+.menu-card:hover {
+    background: #d0d6dd;
+    transform: translateY(-5px);
+}
+
+/* アイコン */
+.menu-icon {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+body {
+    font-family: "Yu Gothic", sans-serif;
+    background: #f7f9fb;
+    text-align: center;
+    margin: 0;
+    padding: 40px;
+}
+
+/* タイトル */
+.menu-title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* カード配置（2列＋中央1列） */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 180px);
+    gap: 30px;
+    justify-content: center;
+}
+
+/* カードデザイン */
+.menu-card {
+    background: #e0e4e9;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 120px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.menu-card:hover {
+    background: #d0d6dd;
+    transform: translateY(-5px);
+}
+
+.menu-card p {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.register-container {
+    width: 350px;
+    margin: 0 auto;
+    background: #e0e4e9;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.register-container label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.register-container input,
+.register-container select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.register-btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.register-btn:hover {
+    background: #357ABD;
+}
